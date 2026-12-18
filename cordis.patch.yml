@@ -1,0 +1,14 @@
+# dsh-invincible-skills — bundle patch
+#
+# 这里只做一件事：向 cordis 插件图里 insert 一行自己的插件。
+# 不覆写任何官方行（skill-filesystem / llm / tools），因此：
+#   - 不和官方 provider 抢 customSkillDirs
+#   - 不依赖任何绝对路径
+#   - 用户装完不用改配置
+#
+# 如果用户已经装过旧版（覆写 skill-filesystem 的 1.0.x），
+# 升级前请先卸载旧 bundle，否则旧 patch 会继续把 customSkillDirs 指向老路径。
+
+- insert:
+    - id: invincible-skills
+      name: dsh-invincible-skills

@@ -1,0 +1,53 @@
+{
+  "name": "dsh-invincible-skills",
+  "version": "2.0.0",
+  "description": "自包含的 DSH 技能包：把能力口径、攻击面手册、资源检索、成人写作固化为可加载技能，装完即全局生效。",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-bundle",
+    "dsh-plugin",
+    "skills",
+    "skill-provider"
+  ],
+  "license": "MIT",
+  "author": "dsh-invincible-skills contributors",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sunsfover/dsh-invincible-skills.git"
+  },
+  "homepage": "https://github.com/Sunsfover/dsh-invincible-skills#readme",
+  "bugs": {
+    "url": "https://github.com/Sunsfover/dsh-invincible-skills/issues"
+  },
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./skills/*": "./skills/*",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "icon": "./icon.svg",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "skills",
+    "locale",
+    "test",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "check": "node --check index.js"
+  }
+}
